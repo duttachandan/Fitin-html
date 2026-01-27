@@ -13,6 +13,11 @@
   src: url("../Fonts/OTF/ClashDisplay-Light.otf");
 }
 
+@font-face {
+  font-family: Akira-font;
+  src: url("../Fonts/akira/Akira-Demo.otf");
+}
+
 a {
   display: inline-block;
   text-decoration: none;
@@ -29,14 +34,42 @@ html {
   --white-font: #fff;
   --clash-display-regular: Clash-display-normal, sans-serif;
   --clash-display-light: Clash-display-Light, sans-serif;
+  --Akira-font: Akira-font, sans-serif;
 }
 
 body {
   font-family: var(--clash-display-regular);
+  background: #000;
 }
 
 .container {
   max-width: 1844px;
+}
+
+.text-yellow {
+  color: var(--primary-color);
+}
+
+.title1 {
+  font-size: 7.344vw;
+  font-family: var(--Akira-font);
+  color: var(--white-font);
+}
+
+.title1 span {
+  color: var(--primary-color);
+  position: relative;
+}
+
+.title1 span::after {
+  content: "";
+  height: 49.55px;
+  position: absolute;
+  right: -7.708vw;
+  top: 60%;
+  transform: translateY(-50%);
+  width: 7.708vw;
+  background: url("../assets/span-stripes.png") center/contain no-repeat;
 }
 
 /* 
@@ -187,6 +220,10 @@ Banner Section
   min-height: 100vh;
   background: url("../assets/banner-bg.png") no-repeat top/cover;
   position: relative;
+  padding: 150px 0 122px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
 }
 
 .banner-section::after {
@@ -199,6 +236,105 @@ Banner Section
   filter: blur(200px);
   bottom: 147px;
   right: -167px;
+  z-index: 99;
+}
+
+.banner-wrpr {
+  position: relative;
+  z-index: 999;
+}
+
+.banner-section .title1 {
+  max-width: 1170px;
+}
+
+.sub-banner-content {
+  font-size: 27px;
+  font-family: var(--clash-display-regular);
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 100%),
+    rgba(255, 255, 255, 0%)
+  );
+  background-clip: text;
+  color: transparent;
+  -webkit-background-clip: text;
+  max-width: 550px;
+}
+
+.trainer-image {
+  display: flex;
+  align-items: center;
+  margin: 40px 0;
+}
+.trainer-image > img {
+  width: 98px;
+  height: 98px;
+  border-radius: 50px;
+  object-fit: cover;
+  margin-left: -26px;
+}
+
+.trainer-image > img:first-child {
+  margin-left: 0;
+}
+
+.trainer-image + p {
+  color: rgba(255, 255, 255, 50%);
+  font-size: 27px;
+  max-width: 300px;
+}
+
+/* 
+Variety of Workout Section
+*/
+
+.vow-sec > .container {
+  max-width: 1920px;
+  padding: 0;
+}
+
+.workout-card {
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 30%);
+  margin-top: 20px;
+}
+
+.workout-card-wrpr {
+  background: url("../assets/workout-bg.png") no-repeat center/cover;
+  position: relative;
+  padding: 83px 158px 50px 50px;
+}
+
+.workout-hdr {
+  font-family: var(--Akira-font);
+  font-size: 25px;
+  text-transform: uppercase;
+  color: var(--white-font);
+}
+
+.workout-card-order {
+  font-size: 139px;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 50%);
+  font-family: var(--Akira-font);
+  color: transparent;
+}
+
+.workout-img {
+  width: 220px;
+  position: absolute;
+  right: 19.94px;
+  bottom: 0;
+}
+
+.horizontal-image {
+  width: 485px;
+}
+
+.workout-img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 @media screen and (max-width: 1900px) {
@@ -327,6 +463,43 @@ Banner Section
   }
 }
 
+@media screen and (max-width: 992px) {
+  .workout-card {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  .workout-card-wrpr {
+    padding: 58px 34px 50px 18px;
+  }
+  .workout-img {
+    right: 0;
+    width: 204px;
+  }
+  .horizontal-image {
+    width: 305px !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .title1 {
+    font-size: 34px;
+  }
+  .sub-banner-content,
+  .trainer-image + p {
+    font-size: 18px;
+  }
+
+  /* Banner Section */
+  .banner-section::after {
+    display: none;
+  }
+  .trainer-image > img {
+    height: 45px;
+    width: 45px;
+    margin-left: -13px;
+  }
+}
+
 @media screen and (max-width: 576px) {
   .navbar-brand {
     width: 110px;
@@ -343,5 +516,12 @@ Banner Section
     justify-content: center;
     align-items: center;
     padding: 0;
+  }
+  .workout-hdr {
+    font-size: 20px;
+  }
+  .workout-img {
+    right: -40px;
+    width: 208px;
   }
 }

@@ -12,175 +12,278 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
 
   <body>
-    <header>
-      <nav class="navbar navbar-expand-xxl">
-        <div class="container">
-          <div class="nav-logo">
-            <a class="navbar-brand" href="index.html">
-              <img src="./assets/Logo.png" alt="" />
-            </a>
-          </div>
-          <div class="sm-btn">
-            <a href="" class="cart-btn">
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z"
-                  stroke="black"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M3 6H21"
-                  stroke="black"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"
-                  stroke="black"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </a>
-            <button class="bg-xxl-search">
-              <img src="./assets/search.png" alt="" />
-            </button>
-          </div>
-
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="offcanvas"
-            data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <div class="offcanvas offcanvas-end" id="navbarSupportedContent">
-            <ul class="navbar-nav mx-auto">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">About Us</a>
-              </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="#"
-                  role="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
+    <div id="luxy">
+      <!-- Header Section -->
+      <header>
+        <nav class="navbar navbar-expand-xxl">
+          <div class="container">
+            <div class="nav-logo">
+              <a class="navbar-brand" href="index.html">
+                <img src="./assets/Logo.png" alt="" />
+              </a>
+            </div>
+            <div class="sm-btn">
+              <a href="" class="cart-btn">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  Features
-                </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li><hr class="dropdown-divider" /></li>
-                  <li>
-                    <a class="dropdown-item" href="#">Something else here</a>
-                  </li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Workouts</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Trainers</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Testimonials</a>
-              </li>
-              <li class="nav-item">
-                <form class="search-xxxl" action="">
-                  <button type="submit">
+                  <path
+                    d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z"
+                    stroke="black"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M3 6H21"
+                    stroke="black"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"
+                    stroke="black"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <button class="bg-xxl-search">
+                <img src="./assets/search.png" alt="" />
+              </button>
+            </div>
+
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-end" id="navbarSupportedContent">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Features
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Another action</a>
+                    </li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Something else here</a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Workouts</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Trainers</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                  <form class="search-xxxl" action="">
+                    <button type="submit">
+                      <img src="./assets/search.png" alt="" />
+                    </button>
+                    <input type="text" name="search-result" />
+                  </form>
+                  <button class="bg-xxl-search">
                     <img src="./assets/search.png" alt="" />
                   </button>
-                  <input type="text" name="search-result" />
-                </form>
-                <button class="bg-xxl-search">
-                  <img src="./assets/search.png" alt="" />
-                </button>
-              </li>
-              <li class="nav-item">
-                <a href="" class="cart-btn">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z"
-                      stroke="black"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                    <path
-                      d="M3 6H21"
-                      stroke="black"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                    <path
-                      d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"
-                      stroke="black"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </a>
-              </li>
-            </ul>
+                </li>
+                <li class="nav-item">
+                  <a href="" class="cart-btn">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M3 6H21"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
 
-            <div class="nav-btn">
-              <a class="sign-btn" href="">
-                <span>Login/Create Account</span>
-                <span
-                  ><svg
-                    width="17"
-                    height="15"
-                    viewBox="0 0 17 15"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M1 6.36395C0.447715 6.36395 0 6.81167 0 7.36395C0 7.91624 0.447715 8.36395 1 8.36395V7.36395V6.36395ZM16.7071 8.07106C17.0976 7.68054 17.0976 7.04737 16.7071 6.65685L10.3431 0.292885C9.95262 -0.0976396 9.31946 -0.0976396 8.92893 0.292885C8.53841 0.683409 8.53841 1.31657 8.92893 1.7071L14.5858 7.36395L8.92893 13.0208C8.53841 13.4113 8.53841 14.0445 8.92893 14.435C9.31946 14.8255 9.95262 14.8255 10.3431 14.435L16.7071 8.07106ZM1 7.36395V8.36395H16V7.36395V6.36395H1V7.36395Z"
-                      fill="black"
-                    />
-                  </svg>
-                </span>
-              </a>
+              <div class="nav-btn">
+                <a class="sign-btn" href="">
+                  <span>Login/Create Account</span>
+                  <span
+                    ><svg
+                      width="17"
+                      height="15"
+                      viewBox="0 0 17 15"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M1 6.36395C0.447715 6.36395 0 6.81167 0 7.36395C0 7.91624 0.447715 8.36395 1 8.36395V7.36395V6.36395ZM16.7071 8.07106C17.0976 7.68054 17.0976 7.04737 16.7071 6.65685L10.3431 0.292885C9.95262 -0.0976396 9.31946 -0.0976396 8.92893 0.292885C8.53841 0.683409 8.53841 1.31657 8.92893 1.7071L14.5858 7.36395L8.92893 13.0208C8.53841 13.4113 8.53841 14.0445 8.92893 14.435C9.31946 14.8255 9.95262 14.8255 10.3431 14.435L16.7071 8.07106ZM1 7.36395V8.36395H16V7.36395V6.36395H1V7.36395Z"
+                        fill="black"
+                      />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <!-- Banner Section -->
+      <section class="banner-section">
+        <div class="container">
+          <div class="banner-wrpr">
+            <div class="row align-items-center">
+              <!-- Extra Content Portion -->
+              <div class="col-xxl-4 col-12">
+                <div class="sub-banner-content">
+                  Lorem ipsum dolor sit amet consectetur. Nullam vitae leo sed
+                  scelerisque.
+                </div>
+                <div class="trainer-image">
+                  <img src="./assets/Fighter 1.png" alt="" />
+                  <img src="./assets/Fighter 2.png" alt="" />
+                  <img src="./assets/Fighter 3.png" alt="" />
+                  <img src="./assets/Fighter 4.png" alt="" />
+                </div>
+                <p>
+                  <span class="text-yellow">12k +</span> Membership Enjoy Our
+                  Programs
+                </p>
+              </div>
+
+              <!-- Heading of Banner Section -->
+              <div class="col-xxl-8 col-12">
+                <h1 class="title1">
+                  FocusFuel
+                  <br />
+                  <span>Fitness</span>
+                </h1>
+                <a href="" class="visit-now">
+                  <span>Visit Now </span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
-      </nav>
-    </header>
+      </section>
 
-    <div class="banner-section">
-      <div class="container"></div>
+      <!-- Variety Of Workouts -->
+      <section class="vow-sec">
+        <div class="container">
+          <div class="swiper workout-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="workout-card">
+                  <div class="workout-card-wrpr">
+                    <div class="workout-hdr">Personal Training</div>
+                    <div class="workout-card-order">01</div>
+                    <div class="workout-img">
+                      <img src="./assets/Personal Training.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="workout-card">
+                  <div class="workout-card-wrpr">
+                    <div class="workout-hdr">Personal Training</div>
+                    <div class="workout-card-order">01</div>
+                    <div class="workout-img">
+                      <img src="./assets/Mask group 1.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="workout-card">
+                  <div class="workout-card-wrpr">
+                    <div class="workout-hdr">Personal Training</div>
+                    <div class="workout-card-order">01</div>
+                    <div class="workout-img horizontal-image">
+                      <img src="./assets/Muscle Building.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="workout-card">
+                  <div class="workout-card-wrpr">
+                    <div class="workout-hdr">Personal Training</div>
+                    <div class="workout-card-order">01</div>
+                    <div class="workout-img">
+                      <img src="./assets/Personal Training.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
 
     <!-- Bootstrap Js -->
@@ -194,6 +297,13 @@
       integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
       crossorigin="anonymous"
     ></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Luxy JS -->
+    <script src="./js/luxy.js"></script>
+
     <script src="./js/script.js"></script>
   </body>
 </html>
